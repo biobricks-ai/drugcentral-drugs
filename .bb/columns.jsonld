@@ -1,0 +1,45 @@
+{
+  "@context": {
+    "@vocab": "https://schema.org/",
+    "cheminf": "http://semanticscience.org/resource/",
+    "obo": "http://purl.obolibrary.org/obo/"
+  },
+  "columns": [
+    {
+      "name": "id",
+      "@type": "schema:identifier",
+      "description": "DrugCentral Identifier",
+      "dataType": "integer"
+    },
+    {
+      "name": "preferred_name",
+      "@type": "schema:name",
+      "description": "Preferred drug name",
+      "dataType": "string"
+    },
+    {
+      "name": "cas_rn",
+      "@type": "cheminf:CHEMINF_000446",
+      "description": "CAS Registry Number",
+      "dataType": "string"
+    },
+    {
+      "name": "synonyms",
+      "@type": "schema:alternateName",
+      "description": "Drug synonyms",
+      "dataType": "string"
+    },
+    {
+      "name": "url",
+      "@type": "schema:url",
+      "description": "DrugCentral URL",
+      "dataType": "string"
+    },
+    {
+      "name": "smiles",
+      "@type": "cheminf:CHEMINF_000018",
+      "description": "Canonical SMILES string",
+      "dataType": "string"
+    }
+  ]
+}

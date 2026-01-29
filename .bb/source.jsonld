@@ -1,0 +1,11 @@
+{
+  "@context": {"@vocab": "https://schema.org/", "dcterms": "http://purl.org/dc/terms/"},
+  "@type": "DataDownload",
+  "name": "DrugCentral Structure Download",
+  "url": "https://drugcentral.org/download",
+  "contentUrl": "https://unmtid-dbs.net/download/DrugCentral/2023/structures.molV2.sdf.gz",
+  "dateAccessed": "2026-01-29",
+  "dcterms:source": "DrugCentral",
+  "license": "https://creativecommons.org/licenses/by-sa/4.0/",
+  "citation": "Avram S, et al. DrugCentral 2021: supports precision medicine and patient safety. Nucleic Acids Res. 2021. doi: 10.1093/nar/gkab1120"
+}

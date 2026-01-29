@@ -1,0 +1,30 @@
+schema: '2.0'
+stages:
+  download:
+    cmd: .venv/bin/python stages/01_download.py
+    deps:
+    - path: stages/01_download.py
+      hash: md5
+      md5: e06cf7c1b09dbb2465cb0c87b5bd51f3
+      size: 462
+    outs:
+    - path: download/structures.molV2.sdf.gz
+      hash: md5
+      md5: 2e4b0e33ca40c5ded94e7a72095400a8
+      size: 1384296
+  build:
+    cmd: .venv/bin/python stages/02_build.py
+    deps:
+    - path: download/structures.molV2.sdf.gz
+      hash: md5
+      md5: 2e4b0e33ca40c5ded94e7a72095400a8
+      size: 1384296
+    - path: stages/02_build.py
+      hash: md5
+      md5: 1a240380d81611e0d6d02b09dfea238a
+      size: 993
+    outs:
+    - path: brick/data.parquet
+      hash: md5
+      md5: 6d59ed6aa645b48481b1d2d814c45e16
+      size: 443681
